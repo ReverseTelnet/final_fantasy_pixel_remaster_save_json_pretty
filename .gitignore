@@ -1,0 +1,54 @@
+###########  macOS Silliness  ###########
+.DS_Store
+
+
+
+###########  Python Silliness  ###########
+__pycache__*
+.python*
+
+
+
+###########  Environmental Variables and Secrets ###########
+.env*
+*.envrc*
+*environmental_variables*
+*simplified_credentials*
+*.git-credentials*
+
+
+
+###########  pyCharm Silliness  ###########
+.idea/
+.idea*
+
+
+
+###########  VSCode Silliness  ###########
+.vscode/
+.vscode*
+
+
+
+###########  Directories ###########
+archive/
+samples/
+json_pretty/
+json_unpretty/
+.vscode/
+
+
+
+###########  Common Files  ###########
+slot*
+*.json
+*.sav
+*=
+
+
+
+###########  Self, Ignore, Copies  ###########
+.gitignore
+ignore*
+ignore/
+copy_of*
